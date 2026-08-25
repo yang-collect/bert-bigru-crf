@@ -1,3 +1,5 @@
+
+
 # 数据介绍
 
 数据来源于百度飞桨的`paddlenlp`内置数据集，数据间的分隔符为`\002`，链接为：https://paddlenlp.bj.bcebos.com/paddlenlp/datasets/waybill.tar.gz
@@ -24,7 +26,7 @@
 
 本文是基于[hugging face transformers](https://huggingface.co/transformers/training.html)实现的`bert-bigru-crf` ,参考 https://github.com/HandsomeCao/Bert-BiLSTM-CRF-pytorch 的实现，这里的`bert`采用的是[bert-base-chinese](https://huggingface.co/bert-base-chinese)是基于字的模型。
 
-将其中的`pytorch_pretrained_bert`和`crf`部分替换为`transfomers`和[pytorch-crf](zhttps://pytorch-crf.readthedocs.io/en/stable/)
+将其中的`pytorch_pretrained_bert`和`crf`部分替换为`transfomers`和[pytorch-crf](https://pytorch-crf.readthedocs.io/en/stable/)
 
 模型在经过15个epoch之后在测试集上的loss为：7.310302734375
 
